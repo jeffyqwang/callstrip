@@ -1,0 +1,7 @@
+# Windows PowerShell 5.1 reads scripts without a BOM in the system code page: keep .ps1 / .cs as UTF-8 with BOM and CRLF
+*.ps1 text eol=crlf
+*.cs  text eol=crlf
+*.md  text eol=lf
+LICENSE text eol=lf
+*.png binary
+*.gif binary
